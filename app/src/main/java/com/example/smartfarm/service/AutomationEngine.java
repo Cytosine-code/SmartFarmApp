@@ -53,15 +53,27 @@ public class AutomationEngine {
     }
 
     /**
+     * 评估规则并计算联动指令（无状态调用：把全部受管设备视为自动联动接管，兼容单元测试）。
+     */
+    public Evaluation evaluate(Reading reading, List<Device> devices, List<AlarmRule> rules) {
+        return evaluate(reading, devices, rules, null);
+    }
+
+    /**
      * 评估规则并计算联动指令。
      *
      * 联动策略：
      * 1. 只处理 enabled && autoLink 且配置了 linkDeviceId 的规则；
      * 2. 方向为 low 的规则在 value &lt; low 时要求联动，方向为 high 的规则在 value &gt; high 时要求联动；
      * 3. 多条规则要求同一台设备时取较大的输出值；
-     * 4. 设备当前状态已满足要求时不再重复下发指令；不再有规则要求的设备会被关闭。
+     * 4. 设备当前状态已满足要求时不再重复下发指令；
+     * 5. 只自动关闭「由自动联动开启（记录在 autoDriven 中）」且当前不再被规则要求的设备，
+     *    用户手动开启的设备不会被联动逻辑误关；autoDriven 传 null 时视为全部受管设备都由联动接管。
+     *
+     * @param autoDriven 由自动联动开启的设备 id 集合，由调用方（FarmRepository）维护
      */
-    public Evaluation evaluate(Reading reading, List<Device> devices, List<AlarmRule> rules) {
+    public Evaluation evaluate(Reading reading, List<Device> devices, List<AlarmRule> rules,
+                               Set<String> autoDriven) {
         Evaluation result = new Evaluation();
         if (reading == null || rules == null) {
             return result;
@@ -128,9 +140,12 @@ public class AutomationEngine {
             }
         }
 
-        // 由自动联动接管、但当前不再需要运行的设备，自动关闭
+        // 由自动联动接管、但当前不再需要运行的设备，自动关闭（人工开启的设备不动）
         for (String deviceId : managedDevices) {
             if (desired.containsKey(deviceId)) {
+                continue;
+            }
+            if (autoDriven != null && !autoDriven.contains(deviceId)) {
                 continue;
             }
             Device device = findDevice(devices, deviceId);

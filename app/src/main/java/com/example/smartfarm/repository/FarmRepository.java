@@ -22,8 +22,10 @@ import com.example.smartfarm.service.AutomationEngine;
 
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 /**
  * 数据仓库（单例）：统一管理 LiveData 状态、json-server 读写、网关数据接入与阈值联动。
@@ -50,6 +52,9 @@ public class FarmRepository {
 
     /** 同一规则同一方向 60 秒内不重复产生告警 */
     private final Map<String, Long> lastAlarmAt = new HashMap<>();
+
+    /** 由自动联动开启的设备 id；人工操作会把设备移出该集合，避免被自动复位逻辑误关 */
+    private final Set<String> autoDriven = new HashSet<>();
 
     private FarmRepository(Context context) {
         gatewayManager = GatewayManager.get(context);
@@ -295,7 +300,7 @@ public class FarmRepository {
             }
         }
 
-        AutomationEngine.Evaluation result = engine.evaluate(reading, deviceList, ruleList);
+        AutomationEngine.Evaluation result = engine.evaluate(reading, deviceList, ruleList, autoDriven);
 
         for (AlarmRecord record : result.getAlarms()) {
             String key = record.getRuleId() + ":" + record.getLevel();
@@ -308,6 +313,12 @@ public class FarmRepository {
         }
 
         for (AutomationEngine.Command command : result.getCommands()) {
+            // 记录联动开启的设备：只有它们才会在参数恢复后被自动关闭
+            if (command.value > 0) {
+                autoDriven.add(command.deviceId);
+            } else {
+                autoDriven.remove(command.deviceId);
+            }
             applyCommand(command.deviceId, command.value);
         }
     }
@@ -357,6 +368,7 @@ public class FarmRepository {
         } else {
             value = on ? 100 : 0;
         }
+        autoDriven.remove(deviceId); // 人工接管，不再由联动逻辑自动关闭
         applyCommand(deviceId, value);
     }
 
@@ -367,6 +379,7 @@ public class FarmRepository {
             return;
         }
         int value = Math.max(1, Math.min(100, brightness));
+        autoDriven.remove(deviceId); // 人工接管，不再由联动逻辑自动关闭
         applyCommand(deviceId, value);
     }
 

@@ -20,7 +20,7 @@
 3. 安装并运行（手机或模拟器需 Android 8.0 及以上）：
 
    - 真机开启 USB 调试后连接电脑，执行 `adb install -r app-debug.apk`；第三方安卓模拟器（MuMu、雷电等）可直接把 APK 拖进模拟器安装。
-   - APP 内 `net/RestClient.java` 的 `BASE_URL` 为 `http://10.0.2.2:3000`，这是 Android 官方模拟器访问宿主机 `localhost` 的固定地址；真机请改为电脑的局域网 IP（`ipconfig` 查看，且 json-server 启动时加 `--host 0.0.0.0`、防火墙放行 3000 端口），或把 `BASE_URL` 改为 `http://127.0.0.1:3000` 并执行 `adb reverse tcp:3000 tcp:3000`。
+   - 本工程 `net/RestClient.java` 的 `BASE_URL` 已设为 `http://127.0.0.1:3000`（USB 真机调试用）：手机开启 USB 调试连接电脑后执行 `adb reverse tcp:3000 tcp:3000`，把手机的 `127.0.0.1:3000` 转发到电脑上的 json-server。若使用 Android 官方模拟器，把 `BASE_URL` 改为 `http://10.0.2.2:3000`；若用真机走局域网，改为电脑的局域网 IP（`ipconfig` 查看，json-server 需加 `--host 0.0.0.0`、防火墙放行 3000 端口）。
 
 4. 默认账号：`admin`，密码：`123456`。
 

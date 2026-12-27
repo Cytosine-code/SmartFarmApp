@@ -22,10 +22,12 @@ import okhttp3.ResponseBody;
 
 /**
  * OkHttp3 网络层封装：统一处理 BASE_URL、JSON 序列化、线程切换与错误回调。
- * 模拟器中 10.0.2.2 指向宿主机，即运行 json-server 的电脑。
+ * 真机调试：USB 连接后执行 adb reverse tcp:3000 tcp:3000，把手机的
+ * 127.0.0.1:3000 转发到电脑上的 json-server；若改用 Android 官方模拟器，
+ * 把地址改为 http://10.0.2.2:3000 即可（模拟器用该地址指向宿主机）。
  */
 public final class RestClient {
-    public static final String BASE_URL = "http://10.0.2.2:3000";
+    public static final String BASE_URL = "http://127.0.0.1:3000";
     private static final MediaType JSON = MediaType.parse("application/json; charset=utf-8");
 
     public static final Gson GSON = new GsonBuilder()

@@ -1,0 +1,335 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "123456",
+      "nickname": "农场主",
+      "farmName": "绿源一号温室",
+      "phone": "13800000000",
+      "role": "农场管理员"
+    }
+  ],
+  "devices": [
+    {
+      "id": "gw-01",
+      "name": "温室网关",
+      "type": "gateway",
+      "location": "1号温室·配电箱",
+      "online": true,
+      "mac": "00:1A:7D:DA:71:13",
+      "firmware": "v1.2.0",
+      "signal": 86,
+      "connected": true
+    },
+    {
+      "id": "pump-01",
+      "name": "灌溉水泵",
+      "type": "pump",
+      "channel": "pump",
+      "location": "1号温室·泵房",
+      "online": true,
+      "on": false,
+      "power": 0
+    },
+    {
+      "id": "valve-01",
+      "name": "主管道水阀",
+      "type": "valve",
+      "channel": "valve",
+      "location": "1号温室·主管道",
+      "online": true,
+      "on": false,
+      "power": 0
+    },
+    {
+      "id": "led-01",
+      "name": "LED 补光灯",
+      "type": "led",
+      "channel": "led",
+      "location": "1号温室·顶部",
+      "online": true,
+      "on": true,
+      "brightness": 65,
+      "power": 65
+    },
+    {
+      "id": "fan-01",
+      "name": "循环通风扇",
+      "type": "fan",
+      "channel": "fan",
+      "location": "1号温室·东侧",
+      "online": true,
+      "on": false,
+      "power": 0
+    },
+    {
+      "id": "s-temp",
+      "name": "空气温度传感器",
+      "type": "sensor",
+      "metric": "temperature",
+      "location": "1号温室·中部",
+      "online": true,
+      "value": 26.4
+    },
+    {
+      "id": "s-hum",
+      "name": "空气湿度传感器",
+      "type": "sensor",
+      "metric": "humidity",
+      "location": "1号温室·中部",
+      "online": true,
+      "value": 61
+    },
+    {
+      "id": "s-light",
+      "name": "光照强度传感器",
+      "type": "sensor",
+      "metric": "light",
+      "location": "1号温室·顶部",
+      "online": true,
+      "value": 520
+    },
+    {
+      "id": "s-co2",
+      "name": "CO₂浓度传感器",
+      "type": "sensor",
+      "metric": "co2",
+      "location": "1号温室·中部",
+      "online": true,
+      "value": 480
+    },
+    {
+      "id": "s-soiltemp",
+      "name": "土壤温度传感器",
+      "type": "sensor",
+      "metric": "soilTemperature",
+      "location": "1号温室·根区",
+      "online": true,
+      "value": 21.3
+    },
+    {
+      "id": "s-soilhum",
+      "name": "土壤湿度传感器",
+      "type": "sensor",
+      "metric": "soilHumidity",
+      "location": "1号温室·根区",
+      "online": true,
+      "value": 36.5
+    }
+  ],
+  "readings": [
+    {
+      "id": 1,
+      "time": "2026-12-26 09:00:00",
+      "temperature": 24.8,
+      "humidity": 64,
+      "light": 460,
+      "co2": 455,
+      "soilTemperature": 20.6,
+      "soilHumidity": 41.2
+    },
+    {
+      "id": 2,
+      "time": "2026-12-26 09:30:00",
+      "temperature": 25.1,
+      "humidity": 63,
+      "light": 480,
+      "co2": 462,
+      "soilTemperature": 20.7,
+      "soilHumidity": 40.1
+    },
+    {
+      "id": 3,
+      "time": "2026-12-26 10:00:00",
+      "temperature": 25.5,
+      "humidity": 62,
+      "light": 505,
+      "co2": 470,
+      "soilTemperature": 20.9,
+      "soilHumidity": 39.2
+    },
+    {
+      "id": 4,
+      "time": "2026-12-26 11:00:00",
+      "temperature": 26.4,
+      "humidity": 60,
+      "light": 560,
+      "co2": 485,
+      "soilTemperature": 21.1,
+      "soilHumidity": 38.6
+    },
+    {
+      "id": 5,
+      "time": "2026-12-26 11:30:00",
+      "temperature": 27.2,
+      "humidity": 59,
+      "light": 545,
+      "co2": 495,
+      "soilTemperature": 21.2,
+      "soilHumidity": 37.8
+    },
+    {
+      "id": 6,
+      "time": "2026-12-26 12:00:00",
+      "temperature": 28.6,
+      "humidity": 58,
+      "light": 530,
+      "co2": 505,
+      "soilTemperature": 21.4,
+      "soilHumidity": 37.2
+    },
+    {
+      "id": 7,
+      "time": "2026-12-26 12:30:00",
+      "temperature": 27.9,
+      "humidity": 60,
+      "light": 515,
+      "co2": 498,
+      "soilTemperature": 21.3,
+      "soilHumidity": 36.9
+    },
+    {
+      "id": 8,
+      "time": "2026-12-26 13:00:00",
+      "temperature": 26.8,
+      "humidity": 61,
+      "light": 510,
+      "co2": 488,
+      "soilTemperature": 21.3,
+      "soilHumidity": 36.7
+    },
+    {
+      "id": 9,
+      "time": "2026-12-26 13:10:00",
+      "temperature": 26.5,
+      "humidity": 61,
+      "light": 518,
+      "co2": 481,
+      "soilTemperature": 21.3,
+      "soilHumidity": 36.6
+    },
+    {
+      "id": 10,
+      "time": "2026-12-26 13:20:00",
+      "temperature": 26.4,
+      "humidity": 61,
+      "light": 520,
+      "co2": 480,
+      "soilTemperature": 21.3,
+      "soilHumidity": 36.5
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-temp",
+      "metric": "temperature",
+      "name": "空气温度区间预警",
+      "unit": "℃",
+      "low": 15,
+      "high": 32,
+      "enabled": true,
+      "autoLink": true,
+      "linkDirection": "high",
+      "linkDeviceId": "fan-01",
+      "linkValue": 100
+    },
+    {
+      "id": "r-hum",
+      "metric": "humidity",
+      "name": "空气湿度区间预警",
+      "unit": "%",
+      "low": 45,
+      "high": 85,
+      "enabled": true,
+      "autoLink": false,
+      "linkDirection": "low",
+      "linkDeviceId": "",
+      "linkValue": 0
+    },
+    {
+      "id": "r-light",
+      "metric": "light",
+      "name": "光照强度区间预警",
+      "unit": "lx",
+      "low": 200,
+      "high": 1200,
+      "enabled": true,
+      "autoLink": true,
+      "linkDirection": "low",
+      "linkDeviceId": "led-01",
+      "linkValue": 70
+    },
+    {
+      "id": "r-co2",
+      "metric": "co2",
+      "name": "CO₂浓度区间预警",
+      "unit": "ppm",
+      "low": 350,
+      "high": 800,
+      "enabled": true,
+      "autoLink": true,
+      "linkDirection": "high",
+      "linkDeviceId": "fan-01",
+      "linkValue": 100
+    },
+    {
+      "id": "r-soil",
+      "metric": "soilHumidity",
+      "name": "土壤湿度区间预警",
+      "unit": "%",
+      "low": 35,
+      "high": 70,
+      "enabled": true,
+      "autoLink": true,
+      "linkDirection": "low",
+      "linkDeviceId": "pump-01",
+      "linkValue": 100
+    },
+    {
+      "id": "r-soiltemp",
+      "metric": "soilTemperature",
+      "name": "土壤温度区间预警",
+      "unit": "℃",
+      "low": 12,
+      "high": 28,
+      "enabled": false,
+      "autoLink": false,
+      "linkDirection": "low",
+      "linkDeviceId": "",
+      "linkValue": 0
+    }
+  ],
+  "alarms": [
+    {
+      "id": 1,
+      "ruleId": "r-temp",
+      "time": "2026-12-26 12:45:00",
+      "metric": "temperature",
+      "level": "high",
+      "value": 32.6,
+      "message": "空气温度区间预警 高于上限，当前 32.6℃（阈值 15 ~ 32℃）",
+      "handled": false
+    },
+    {
+      "id": 2,
+      "ruleId": "r-soil",
+      "time": "2026-12-26 09:12:00",
+      "metric": "soilHumidity",
+      "level": "low",
+      "value": 32,
+      "message": "土壤湿度区间预警 低于下限，当前 32%（阈值 35 ~ 70%）",
+      "handled": true
+    },
+    {
+      "id": 3,
+      "ruleId": "r-light",
+      "time": "2026-12-26 06:40:00",
+      "metric": "light",
+      "level": "low",
+      "value": 150,
+      "message": "光照强度区间预警 低于下限，当前 150lx（阈值 200 ~ 1200lx）",
+      "handled": true
+    }
+  ]
+}

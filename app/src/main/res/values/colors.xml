@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#2E7D32</color>
+    <color name="brandDark">#1B5E20</color>
+    <color name="brandMid">#43A047</color>
+    <color name="brandLight">#E8F5E9</color>
+    <color name="brandSoft">#C8E6C9</color>
+
+    <color name="accent">#F9A825</color>
+    <color name="accentDark">#F57F17</color>
+    <color name="accentLight">#FFF8E1</color>
+
+    <color name="teal">#00897B</color>
+    <color name="tealLight">#E0F2F1</color>
+    <color name="sky">#1E88E5</color>
+    <color name="skyLight">#E3F2FD</color>
+    <color name="co2">#607D8B</color>
+    <color name="co2Light">#ECEFF1</color>
+    <color name="soil">#8D6E63</color>
+    <color name="soilLight">#EFEBE9</color>
+
+    <color name="danger">#E53935</color>
+    <color name="dangerLight">#FFEBEE</color>
+    <color name="warning">#FB8C00</color>
+    <color name="warningLight">#FFF3E0</color>
+    <color name="success">#43A047</color>
+
+    <color name="pageBg">#F3F7F2</color>
+    <color name="cardBg">#FFFFFF</color>
+    <color name="textPrimary">#1C2B1D</color>
+    <color name="textSecondary">#63736A</color>
+    <color name="textHint">#9AA8A0</color>
+    <color name="divider">#E3EBE4</color>
+    <color name="offline">#B0BEC5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

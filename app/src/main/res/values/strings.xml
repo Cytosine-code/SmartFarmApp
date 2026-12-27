@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智慧农业</string>
+    <string name="app_subtitle">温室大棚远程监测与控制</string>
+
+    <string name="state_normal">正常</string>
+    <string name="state_high">偏高</string>
+    <string name="state_low">偏低</string>
+    <string name="device_pump">水泵</string>
+    <string name="device_valve">水阀</string>
+
+    <!-- 登录 -->
+    <string name="login_title">欢迎回来</string>
+    <string name="login_subtitle">登录后管理你的温室设备</string>
+    <string name="hint_username">请输入账号</string>
+    <string name="hint_password">请输入密码</string>
+    <string name="btn_login">登 录</string>
+    <string name="login_remember">记住登录状态</string>
+    <string name="login_demo">演示账号 admin / 123456</string>
+    <string name="login_empty">请输入账号和密码</string>
+    <string name="login_fail">账号或密码错误</string>
+    <string name="login_network">无法连接数据服务，请确认 json-server 已启动</string>
+    <string name="login_success">登录成功</string>
+    <string name="login_loading">正在登录…</string>
+    <string name="cd_logo">应用图标</string>
+    <string name="cd_username">账号</string>
+    <string name="cd_password">密码</string>
+
+    <!-- 底部导航 / 标签 -->
+    <string name="tab_overview">总览</string>
+    <string name="tab_irrigation">灌溉</string>
+    <string name="tab_light">光照</string>
+    <string name="tab_monitor">监测</string>
+    <string name="tab_device">设备</string>
+    <string name="cd_profile">个人中心</string>
+
+    <!-- 通用 -->
+    <string name="loading">加载中…</string>
+    <string name="back">返回</string>
+    <string name="unknown">未知</string>
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+
+    <!-- 参数名称与单位 -->
+    <string name="metric_temperature">空气温度</string>
+    <string name="metric_humidity">空气湿度</string>
+    <string name="metric_light">光照强度</string>
+    <string name="metric_co2">CO₂浓度</string>
+    <string name="metric_soilTemperature">土壤温度</string>
+    <string name="metric_soilHumidity">土壤湿度</string>
+    <string name="unit_celsius">℃</string>
+    <string name="unit_percent">%</string>
+    <string name="unit_lux">lx</string>
+    <string name="unit_ppm">ppm</string>
+
+    <!-- 总览 -->
+    <string name="overview_title">实时总览</string>
+    <string name="overview_hello">你好，%1$s</string>
+    <string name="overview_gateway_online">网关在线</string>
+    <string name="overview_gateway_offline">网关离线</string>
+    <string name="overview_trend_title">实时趋势</string>
+    <string name="overview_trend_empty">等待采集数据…</string>
+    <string name="overview_alarm_title">最新告警</string>
+    <string name="overview_alarm_none">环境参数均在正常范围内</string>
+    <string name="overview_view_all">查看全部</string>
+    <string name="chip_temp">温度</string>
+    <string name="chip_humidity">湿度</string>
+    <string name="chip_light">光照</string>
+    <string name="chip_co2">CO₂</string>
+    <string name="overview_updated">更新于 %1$s</string>
+
+    <!-- 智能灌溉 -->
+    <string name="irrigation_title">智能灌溉</string>
+    <string name="irrigation_sub">土壤墒情与灌溉设备控制</string>
+    <string name="irrigation_soil_moisture">土壤湿度</string>
+    <string name="irrigation_soil_temp">土壤温度</string>
+    <string name="irrigation_auto">自动灌溉</string>
+    <string name="irrigation_auto_desc">土壤湿度低于下限时自动开启水泵</string>
+    <string name="irrigation_devices">灌溉设备</string>
+    <string name="irrigation_running">运行中</string>
+    <string name="irrigation_idle">已关闭</string>
+    <string name="irrigation_offline">设备离线</string>
+    <string name="irrigation_pump_hint">为作物补水，湿度低于阈值时自动联动</string>
+    <string name="irrigation_valve_hint">控制主管道通断，检修时建议关闭</string>
+    <string name="irrigation_standby">当前未灌溉</string>
+    <string name="irrigation_watering">正在灌溉，土壤湿度回升中…</string>
+    <string name="irrigation_switch_on">已开启%1$s</string>
+    <string name="irrigation_switch_off">已关闭%1$s</string>
+    <string name="irrigation_auto_tip">已开启自动灌溉：土壤湿度低于 %1$s 时自动开启水泵</string>
+    <string name="irrigation_auto_tip_off">自动灌溉已关闭，可手动控制水泵与水阀</string>
+    <string name="irrigation_rule_missing">未找到土壤湿度预警规则</string>
+    <string name="irrigation_level">实时含水率</string>
+
+    <!-- 智能光照 -->
+    <string name="light_title">智能光照</string>
+    <string name="light_sub">光照采集与 LED 补光调节</string>
+    <string name="light_intensity">当前光照强度</string>
+    <string name="light_led">LED 补光灯</string>
+    <string name="light_brightness">补光亮度</string>
+    <string name="light_auto">自动补光</string>
+    <string name="light_auto_desc">光照低于下限时自动开启补光并调到设定亮度</string>
+    <string name="light_preset_soft">柔和 30%</string>
+    <string name="light_preset_normal">标准 60%</string>
+    <string name="light_preset_bright">强光 100%</string>
+    <string name="light_auto_on_tip">自动补光已开启：光照低于 %1$s lx 时自动补光</string>
+    <string name="light_auto_off_tip">自动补光已关闭，可手动调节补光亮度</string>
+    <string name="light_led_off">补光灯已关闭</string>
+    <string name="light_led_on">补光灯已开启，亮度 %1$d%%</string>
+    <string name="light_brightness_value">亮度 %1$d%%</string>
+    <string name="light_mode_manual">手动调节</string>
+    <string name="light_rule_missing">未找到光照强度预警规则</string>
+    <string name="light_led_online">设备在线</string>
+
+    <!-- 环境监测 -->
+    <string name="monitor_title">环境监测</string>
+    <string name="monitor_sub">多参数实时采集与历史记录</string>
+    <string name="monitor_sensors">传感器列表</string>
+    <string name="monitor_history">历史采集记录</string>
+    <string name="monitor_rules">阈值预警规则</string>
+    <string name="monitor_rules_desc">配置上下限、启用越限联动</string>
+    <string name="monitor_alarms">告警记录</string>
+    <string name="monitor_alarms_desc">查看越限告警与处理状态</string>
+    <string name="monitor_history_count">最近 %1$d 条记录</string>
+    <string name="monitor_online_count">在线 %1$d/%2$d</string>
+    <string name="monitor_alarm_badge">%1$d 条未处理</string>
+    <string name="monitor_rule_badge">%1$d 条启用</string>
+    <string name="monitor_alarm_none">暂无未处理告警</string>
+    <string name="light_range">适宜区间 %1$s ~ %2$s lx</string>
+
+    <!-- 阈值预警配置 -->
+    <string name="threshold_title">阈值预警配置</string>
+    <string name="threshold_sub">参数越限时触发告警，并可联动对应设备</string>
+    <string name="rule_range">%1$s ~ %2$s %3$s</string>
+    <string name="rule_enabled">已启用</string>
+    <string name="rule_disabled">已停用</string>
+    <string name="rule_link_target">联动：%1$s · 输出 %2$d</string>
+    <string name="rule_no_link">未配置联动</string>
+    <string name="rule_edit_title">编辑预警规则</string>
+    <string name="rule_low">下限</string>
+    <string name="rule_high">上限</string>
+    <string name="rule_enable">启用该规则</string>
+    <string name="rule_link_switch">越限自动联动</string>
+    <string name="rule_link_device">联动设备</string>
+    <string name="rule_link_value">联动输出值（LED 亮度 0-100）</string>
+    <string name="rule_saved">规则已保存</string>
+    <string name="rule_invalid">下限必须小于上限</string>
+    <string name="rule_toggle_on">规则已启用</string>
+    <string name="rule_toggle_off">规则已停用</string>
+    <string name="rule_none_device">无可用联动设备</string>
+
+    <!-- 告警记录 -->
+    <string name="alarm_title">告警记录</string>
+    <string name="alarm_filter_all">全部</string>
+    <string name="alarm_filter_pending">未处理</string>
+    <string name="alarm_filter_done">已处理</string>
+    <string name="alarm_empty">暂无告警记录</string>
+    <string name="alarm_handled">已处理</string>
+    <string name="alarm_pending">未处理</string>
+    <string name="alarm_marked">已标记为已处理</string>
+    <string name="alarm_level_high">越上限</string>
+    <string name="alarm_level_low">越下限</string>
+
+    <!-- 智能控制中心 -->
+    <string name="device_title">智能控制中心</string>
+    <string name="device_sub">网关连接管理与设备指令转发</string>
+    <string name="device_gateway">网关状态</string>
+    <string name="device_gateway_name">温室网关</string>
+    <string name="device_mode_sim">模拟网关</string>
+    <string name="device_mode_bt">蓝牙网关</string>
+    <string name="device_connect_bt">连接蓝牙网关</string>
+    <string name="device_connect_sim">切回模拟网关</string>
+    <string name="device_bt_unavailable">蓝牙不可用，继续使用模拟数据</string>
+    <string name="device_bt_no_bond">暂无已配对设备，继续使用模拟数据</string>
+    <string name="device_list">设备列表</string>
+    <string name="device_count">%1$d 台设备 · %2$d 台在线</string>
+    <string name="device_online">在线</string>
+    <string name="device_offline">离线</string>
+    <string name="device_on">运行中</string>
+    <string name="device_off">已关闭</string>
+    <string name="device_brightness">亮度 %1$d%%</string>
+    <string name="device_detail">设备详情</string>
+    <string name="device_mac">MAC 地址</string>
+    <string name="device_location">安装位置</string>
+    <string name="device_channel">通道</string>
+    <string name="device_firmware">固件版本</string>
+    <string name="device_signal">信号强度</string>
+    <string name="device_type">设备类型</string>
+    <string name="device_close">关闭</string>
+    <string name="device_bt_permission_denied">未授予蓝牙权限，继续使用模拟数据</string>
+    <string name="device_bt_dialog_title">选择已配对的蓝牙网关</string>
+
+    <!-- 个人中心 -->
+    <string name="profile_farm">我的农场</string>
+    <string name="profile_devices">设备总数</string>
+    <string name="profile_online">在线设备</string>
+    <string name="profile_alarms">未处理告警</string>
+    <string name="profile_rules">预警规则</string>
+    <string name="profile_settings">系统设置</string>
+    <string name="profile_threshold">阈值预警设置</string>
+    <string name="profile_alarm_center">告警记录</string>
+    <string name="profile_about">关于应用</string>
+    <string name="profile_logout">退出登录</string>
+    <string name="profile_logout_confirm">确定要退出当前账号吗？</string>
+    <string name="profile_about_text">智慧农业控制APP v1.0\n面向温室与大棚的远程监测与控制应用\n数据交互：OkHttp3 + json-server + 蓝牙 SPP\n硬件通信数据支持模拟\n《移动应用软件开发技术》大作业</string>
+    <string name="profile_role_admin">农场管理员</string>
+    <string name="cd_avatar">头像</string>
+    <string name="cd_arrow">进入</string>
+</resources>

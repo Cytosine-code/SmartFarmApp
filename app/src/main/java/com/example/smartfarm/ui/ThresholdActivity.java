@@ -39,6 +39,7 @@ public class ThresholdActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_threshold);
+        Edge.apply(this);
 
         findViewById(R.id.btn_back).setOnClickListener(v -> finish());
 

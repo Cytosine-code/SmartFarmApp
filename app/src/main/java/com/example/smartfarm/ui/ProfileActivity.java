@@ -34,6 +34,7 @@ public class ProfileActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_profile);
+        Edge.apply(this);
 
         tvName = findViewById(R.id.tv_profile_name);
         tvSub = findViewById(R.id.tv_profile_sub);
